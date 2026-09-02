@@ -1,0 +1,109 @@
+
+
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Northstar Order Integration Payload",
+  "type": "object",
+  "required": [
+    "order_id",
+    "customer_id",
+    "customer_name",
+    "customer_email",
+    "created_at",
+    "status",
+    "order_total",
+    "currency",
+    "delivery_postcode",
+    "fulfillment_type",
+    "metadata"
+  ],
+  "properties": {
+    "order_id": {
+      "type": "string",
+      "pattern": "^ORD-[A-Z0-9-]+$"
+    },
+    "customer_id": {
+      "type": "string",
+      "pattern": "^CUS-[A-Z0-9-]+$"
+    },
+    "customer_name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "customer_email": {
+      "type": "string",
+      "format": "email"
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "confirmed",
+        "cancelled"
+      ]
+    },
+    "order_total": {
+      "type": "number",
+      "minimum": 0
+    },
+    "currency": {
+      "type": "string",
+      "enum": [
+        "USD",
+        "GBP",
+        "EUR"
+      ]
+    },
+    "delivery_postcode": {
+      "type": "string",
+      "minLength": 3
+    },
+    "fulfillment_type": {
+      "type": "string",
+      "enum": [
+        "standard",
+        "express",
+        "click_and_collect"
+      ]
+    },
+    "metadata": {
+      "type": "object",
+      "required": [
+        "source_system",
+        "channel",
+        "priority"
+      ],
+      "properties": {
+        "source_system": {
+          "type": "string",
+          "enum": [
+            "northstar_oms",
+            "northstar_crm"
+          ]
+        },
+        "channel": {
+          "type": "string",
+          "enum": [
+            "ecommerce",
+            "retail",
+            "marketplace"
+          ]
+        },
+        "priority": {
+          "type": "string",
+          "enum": [
+            "normal",
+            "high",
+            "urgent"
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

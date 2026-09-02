@@ -1,0 +1,32 @@
+{
+  "test_case": {
+    "scenario_id": "SCN-E",
+    "scenario_name": "Blocked - Low Business Value",
+    "expected_readiness": "low",
+    "authentication_simulation": "failure",
+    "simulated_http_status": 401,
+    "required_data_available": false,
+    "unavailable_required_fields": [
+      "order_id",
+      "customer_id"
+    ],
+    "integration_dependency": "legacy_sftp_gateway",
+    "dependency_supported": false
+  },
+  "payload": {
+    "customer_id": null,
+    "customer_name": "Noah Bennett",
+    "customer_email": "noah.bennett@example.com",
+    "created_at": "2026-08-17T09:00:00Z",
+    "status": "pending",
+    "order_total": 85,
+    "currency": "USD",
+    "delivery_postcode": "10001",
+    "fulfillment_type": "standard",
+    "metadata": {
+      "source_system": "legacy_erp",
+      "channel": "retail",
+      "priority": "normal"
+    }
+  }
+}

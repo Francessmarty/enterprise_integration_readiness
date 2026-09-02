@@ -1,0 +1,33 @@
+
+{
+  "test_case": {
+    "scenario_id": "SCN-C",
+    "scenario_name": "Blocked",
+    "expected_readiness": "low",
+    "authentication_simulation": "failure",
+    "simulated_http_status": 401,
+    "required_data_available": false,
+    "unavailable_required_fields": [
+      "order_id",
+      "customer_id"
+    ],
+    "integration_dependency": "legacy_sftp_gateway",
+    "dependency_supported": false
+  },
+  "payload": {
+    "customer_id": null,
+    "customer_name": "Leila Morgan",
+    "customer_email": "leila.morgan@example.com",
+    "created_at": "2026-08-15T09:00:00Z",
+    "status": "pending",
+    "order_total": 310,
+    "currency": "USD",
+    "delivery_postcode": "90210",
+    "fulfillment_type": "express",
+    "metadata": {
+      "source_system": "legacy_erp",
+      "channel": "marketplace",
+      "priority": "urgent"
+    }
+  }
+}

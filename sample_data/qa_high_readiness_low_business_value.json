@@ -1,0 +1,29 @@
+{
+  "test_case": {
+    "scenario_id": "QA-D",
+    "scenario_name": "High Readiness - Low Business Value",
+    "expected_readiness": "high",
+    "authentication_simulation": "success",
+    "simulated_http_status": 200,
+    "required_data_available": true,
+    "integration_dependency": "rest_api",
+    "dependency_supported": true
+  },
+  "payload": {
+    "order_id": "ORD-2026-2001",
+    "customer_id": "CUS-2001",
+    "customer_name": "Builds Frances",
+    "customer_email": "builds.frances@example.com",
+    "created_at": "2026-08-17T07:30:00Z",
+    "status": "pending",
+    "order_total": 249.95,
+    "currency": "USD",
+    "delivery_postcode": "10001",
+    "fulfillment_type": "express",
+    "metadata": {
+      "source_system": "northstar_oms",
+      "channel": "ecommerce",
+      "priority": "high"
+    }
+  }
+}

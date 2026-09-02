@@ -1,0 +1,28 @@
+
+{
+  "test_case": {
+    "scenario_id": "SCN-B",
+    "scenario_name": "Fix Required",
+    "expected_readiness": "moderate",
+    "authentication_simulation": "success",
+    "simulated_http_status": 400,
+    "required_data_available": true,
+    "integration_dependency": "rest_api",
+    "dependency_supported": true
+  },
+  "payload": {
+    "order_id": "ORD-2026-1002",
+    "customerId": "CUS-1002",
+    "customer_name": "Daniel Brooks",
+    "created_at": "15/08/2026 08:15",
+    "status": "awaiting_dispatch",
+    "order_total": 179.5,
+    "currency": "USD",
+    "delivery_postcode": "M1 1AE",
+    "fulfillment_type": "standard",
+    "metadata": {
+      "channel": "retail",
+      "priority": "normal"
+    }
+  }
+}

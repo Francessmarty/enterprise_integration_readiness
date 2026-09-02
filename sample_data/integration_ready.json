@@ -1,0 +1,30 @@
+
+{
+  "test_case": {
+    "scenario_id": "SCN-A",
+    "scenario_name": "Integration Ready",
+    "expected_readiness": "high",
+    "authentication_simulation": "success",
+    "simulated_http_status": 200,
+    "required_data_available": true,
+    "integration_dependency": "rest_api",
+    "dependency_supported": true
+  },
+  "payload": {
+    "order_id": "ORD-2026-1001",
+    "customer_id": "CUS-1001",
+    "customer_name": "Frances Builds",
+    "customer_email": "frances.builds@example.com",
+    "created_at": "2026-08-15T07:30:00Z",
+    "status": "pending",
+    "order_total": 249.95,
+    "currency": "USD",
+    "delivery_postcode": "10001",
+    "fulfillment_type": "express",
+    "metadata": {
+      "source_system": "northstar_oms",
+      "channel": "ecommerce",
+      "priority": "high"
+    }
+  }
+}
